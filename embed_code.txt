@@ -1,0 +1,8 @@
+Video URL:
+https://thesmpison32.github.io/player/?list=https://raw.githubusercontent.com/thesmpison32/1e30824168664079/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://thesmpison32.github.io/player/?list=https://raw.githubusercontent.com/thesmpison32/1e30824168664079/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Subtitle 1): https://user-images.dizzyhost.tech/subtitles/a78e7094e015e008102187612ff4df44.srt
